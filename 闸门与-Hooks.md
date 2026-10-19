@@ -16,7 +16,7 @@
 
 ## “查过”的判定
 
-- MCP 的 `search_memory`，或终端里运行 `pmem search --module <模块>`（输出不能丢弃）。
+- MCP 的 `search_memory`，或终端里运行 `pmem search --module <模块>`（要执行完且输出可见，丢弃输出不算）。
 - 检索要真正返回结果才算，调用失败不算。
 - 别的记忆服务也叫 `search_memory` 时，它的结果不算“查过 pmem”（pmem 的返回带 `"server": "pmem"` 标记）。
 
@@ -33,12 +33,15 @@
 
 - 读代码、在模块里搜索时，附上该模块的现行结论摘要。
 - 回合结束时，本轮问题提到的、或看过代码的模块有记忆却没查过，要求 AI 查过后核对回答。
+- 回合结束的追问（含“改了模块没写记忆”）以“[pmem] 以下是 pmem 自动发给 AI 的提醒”开头，用户不需要处理；Claude Code、Codex 下以 Hook 反馈的形式出现。
 
 ## Cursor 接入的 Hook 事件
 
 sessionStart（经 `.memory/bin/pmem-hook`，没装 pmem 时提示安装）、beforeSubmitPrompt、preToolUse、afterMCPExecution、afterFileEdit、postToolUse、preCompact、stop。
 
-Hook 出任何异常都直接放行，不会卡住开发；错误写入本机缓存目录的 `hook-errors.log`，`pmem doctor` 会显示近 24 小时的错误。
+Hook 出任何异常都直接放行，不会卡住开发，放行后提醒一次；错误写入本机缓存目录的 `hook-errors.log`，`pmem doctor` 会显示近 24 小时的错误。
+
+MCP 服务由看门狗守护：崩溃、卡死或 pmem 升级后自动重启并重放握手，客户端不会断开。
 
 ## 已知限制
 
