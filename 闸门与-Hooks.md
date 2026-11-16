@@ -49,7 +49,7 @@ MCP 服务由看门狗守护：崩溃、卡死或 pmem 升级后自动重启并�
 ## 已知限制
 
 - 事后比对只能提醒，拦不住。
-- Claude Code、Codex 的接入只做过模拟测试。
+- Cursor、Claude Code、Codex 均已在真实会话验证可用；各家 Hook / MCP 细节以 `pmem init` 与 `pmem doctor` 为准。
 - Cursor 不允许在提问时注入内容，纯问答的记忆审查发生在回合结束时。
 - 按函数判断过期只支持 Git；SVN 按文件判断。
 - 旧的 MCP 服务进程没重启时返回结果不带 pmem 标记，可改用终端 `pmem search`，或重启 Cursor。
