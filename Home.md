@@ -25,9 +25,9 @@
 
 ## 效果：和没有记忆系统相比
 
-### 当前版本 0.7.1
+### 当前版本 0.7.2
 
-本仓库 `pmem report --days 30`（2026-11-21）：
+本仓库 `pmem report --days 30`（2026-11-21）。0.7.2 不改检索排序和采用判定，下表沿用这份报告：
 
 | 指标 | 当前数字 | 本版相关说明 |
 |---|---|---|
@@ -38,7 +38,8 @@
 | 结束提醒后真去写 | **65%** | 同上 |
 | 防错类占比 | 本期新增教训里 **65%**（目标 ≥30%） | 排除项 / 风险 / 更正 |
 | 接入 | Cursor / Claude Code / Codex | 均已在真实会话验证可用 |
-| v0.7 能力 | 已发布（当前 0.7.1） | `enforced_by`（规则需核实双态）、`facets`/`when`、doctor when、返回契约、pyright；Watchdog WinError 6 重试 |
+| v0.7 能力 | 已发布 | `enforced_by`（规则需核实双态）、`facets`/`when`、doctor when、返回契约、pyright；0.7.1 补 Watchdog WinError 6 重试 |
+| v0.7.2 能力 | 已发布（当前 0.7.2） | `source.kind` 只标来源、不参与排序；`valid_from` 必须是 YYYY-MM-DD，只影响 `as_of`；`pmem spec closed` 只读核对闭集 |
 
 更完整的表与口径见 [使用手册 · 收益](https://mry-ship.github.io/pmem/pmem-guide.html#benefits) 与仓库 README「效果」。
 
