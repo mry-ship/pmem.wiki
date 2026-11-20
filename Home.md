@@ -38,7 +38,7 @@
 | 结束提醒后真去写 | **65%** | 同上 |
 | 防错类占比 | 本期新增教训里 **65%**（目标 ≥30%） | 排除项 / 风险 / 更正 |
 | 接入 | Cursor / Claude Code / Codex | 均已在真实会话验证可用 |
-| v0.7 能力 | 已发布 | `enforced_by`、`facets`/`when`、边界校验、返回契约、pyright |
+| v0.7 能力 | 已发布（当前 0.7.1） | `enforced_by`（规则需核实双态）、`facets`/`when`、doctor when、返回契约、pyright；Watchdog WinError 6 重试 |
 
 更完整的表与口径见 [使用手册 · 收益](https://mry-ship.github.io/pmem/pmem-guide.html#benefits) 与仓库 README「效果」。
 
