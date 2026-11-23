@@ -25,9 +25,9 @@
 
 ## 效果：和没有记忆系统相比
 
-### 当前版本 0.7.3
+### 当前版本 0.7.4
 
-本仓库 `pmem report --days 30`（2026-11-21）。0.7.3 不改检索排序和采用判定，下表沿用这份报告：
+本仓库 `pmem report --days 30`（2026-11-21）。0.7.4 不改检索排序和采用判定，下表沿用这份报告：
 
 | 指标 | 当前数字 | 本版相关说明 |
 |---|---|---|
@@ -40,7 +40,8 @@
 | 接入 | Cursor / Claude Code / Codex | 均已在真实会话验证可用 |
 | v0.7 能力 | 已发布 | `enforced_by`（规则需核实双态）、`facets`/`when`、doctor when、返回契约、pyright；0.7.1 补 Watchdog WinError 6 重试 |
 | v0.7.2 能力 | 已发布 | `source.kind` 只标来源、不参与排序；`valid_from` 必须是 YYYY-MM-DD，只影响 `as_of`；`pmem spec closed` 只读核对闭集 |
-| v0.7.3 能力 | 已发布（当前 0.7.3） | 工程质量规则与 `pmem-minimal` / `pmem-review` 独立于记忆规则；`spec.reminder` 与 `spec.read_before_edit` 默认开启；`reading_hint` 只在过期、有前提或多条时给一次 |
+| v0.7.3 能力 | 已发布 | 工程质量规则与 `pmem-minimal` / `pmem-review` 独立于记忆规则；`spec.reminder` 与 `spec.read_before_edit` 默认开启；`reading_hint` 只在过期、有前提或多条时给一次 |
+| v0.7.4 能力 | 已发布（当前 0.7.4） | `spec closed` 原文按同一文件顺序核对并剥说明前缀；规格摘录给契约全文，已读看整份对话；拒绝文案写明摘录后再改可放行；`modules.yaml` 认 `schema_version` |
 
 更完整的表与口径见 [使用手册 · 收益](https://mry-ship.github.io/pmem/pmem-guide.html#benefits) 与仓库 README「效果」。
 
